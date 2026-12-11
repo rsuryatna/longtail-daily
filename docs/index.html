@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longtail Daily — Solana Market Recap &amp; Narrative Rotation</title>
+<meta name="description" content="A daily Solana market recap and narrative rotation tracker, powered by the CoinGecko API.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <div>
+      <h1>Longtail Daily</h1>
+      <p class="tagline">Solana market recap &amp; narrative rotation, every day</p>
+    </div>
+  </div>
+  <div class="updated" id="updated">Loading the latest recap…</div>
+</header>
+
+<main id="app" hidden>
+  <section class="headline-grid" id="headline"></section>
+
+  <section class="panel">
+    <h2>Narrative rotation <span class="hint">24h market-cap change by narrative</span></h2>
+    <div id="rotation-summary" class="rotation-summary"></div>
+    <div id="narratives"></div>
+    <p class="method" id="narrative-method"></p>
+  </section>
+
+  <section class="two-col">
+    <div class="panel">
+      <h2>Solana movers <span class="hint">liquid ecosystem coins, 24h</span></h2>
+      <h3 class="subhead gain">Top gainers</h3>
+      <div id="gainers"></div>
+      <h3 class="subhead lose">Top losers</h3>
+      <div id="losers"></div>
+    </div>
+    <div class="panel">
+      <h2>Onchain pulse <span class="hint">trending Solana pools</span></h2>
+      <div id="pools"></div>
+      <h3 class="subhead">Trending searches</h3>
+      <div id="trending" class="chips"></div>
+    </div>
+  </section>
+
+  <section class="panel recap-panel">
+    <h2>Today's shareable recap</h2>
+    <pre id="recap-text"></pre>
+    <button id="copy-recap" type="button">Copy recap</button>
+    <span id="copy-status" role="status"></span>
+  </section>
+
+  <section class="panel">
+    <h2>Archive</h2>
+    <div id="archive" class="chips"></div>
+  </section>
+</main>
+
+<p id="error" class="error" hidden></p>
+
+<footer>
+  <p>Data by <a href="https://www.coingecko.com/en/api" rel="noopener">CoinGecko API</a>.
+  Ecosystem aggregates exclude stablecoins, wrapped assets and tokenized funds;
+  breadth counts liquid ecosystem coins (market cap ≥ $5M, 24h volume ≥ $250k) trading green.
+  Category moves beyond ±25% in 24h are flagged as likely composition changes, not momentum.
+  Built for the Long Tail hackathon (Superteam Earn × CoinGecko). Not financial advice.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
