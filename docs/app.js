@@ -49,7 +49,7 @@ function renderHeadline(r) {
     {
       label: "Solana ecosystem",
       value: fmtUsd(eco.market_cap_usd),
-      sub: `${eco.coins_tracked} coins tracked · ${fmtUsd(eco.volume_24h_usd)} 24h volume`,
+      sub: `${eco.coins_tracked} coins tracked · ${eco.coins_excluded_stable_wrapped} stable/wrapped excluded · ${fmtUsd(eco.volume_24h_usd)} 24h volume`,
     },
     {
       label: "Ecosystem breadth",
