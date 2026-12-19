@@ -1,0 +1,353 @@
+{
+  "generated_at": "2026-12-19T00:28:17Z",
+  "headline": {
+    "sol_price_usd": 58.03,
+    "sol_change_24h_pct": 2.79,
+    "sol_change_7d_pct": 0.96,
+    "btc_price_usd": 45723,
+    "btc_change_24h_pct": 1.08,
+    "total_market_cap_usd": 1732612969438.619,
+    "total_market_cap_change_24h_pct": -0.8,
+    "btc_dominance_pct": 53.07,
+    "fear_and_greed": 15,
+    "fear_and_greed_label": "extreme_fear"
+  },
+  "solana_ecosystem": {
+    "coins_tracked": 964,
+    "coins_excluded_stable_wrapped": 36,
+    "market_cap_usd": 74851888156,
+    "volume_24h_usd": 5824103329.889,
+    "breadth_green_pct": 78.3,
+    "breadth_sample": 217,
+    "top_gainers": [
+      {
+        "id": "etchy",
+        "symbol": "ETCHY",
+        "name": "Etchy",
+        "price_usd": 0.00626464,
+        "change_24h_pct": 41.78,
+        "market_cap_usd": 5368074,
+        "volume_24h_usd": 1246270,
+        "image": "https://coin-images.coingecko.com/coins/images/102180579/large/kj31kwy7ksmwi31rgv3zz12nn7b2.?1796736466"
+      },
+      {
+        "id": "the-black-bull",
+        "symbol": "ANSEM",
+        "name": "The Black Bull",
+        "price_usd": 0.01909646,
+        "change_24h_pct": 26.98,
+        "market_cap_usd": 8519104,
+        "volume_24h_usd": 1404849,
+        "image": "https://coin-images.coingecko.com/coins/images/102174035/large/IMG_9497.jpeg?1782005339"
+      },
+      {
+        "id": "starpower",
+        "symbol": "STAR",
+        "name": "Starpower",
+        "price_usd": 0.03876306,
+        "change_24h_pct": 21.46,
+        "market_cap_usd": 15634735,
+        "volume_24h_usd": 14996011,
+        "image": "https://coin-images.coingecko.com/coins/images/102173394/large/starpower.png?1779343117"
+      },
+      {
+        "id": "virtual-protocol",
+        "symbol": "VIRTUAL",
+        "name": "Virtuals Protocol",
+        "price_usd": 0.316193,
+        "change_24h_pct": 16.07,
+        "market_cap_usd": 208363116,
+        "volume_24h_usd": 29917815,
+        "image": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054"
+      },
+      {
+        "id": "comedian",
+        "symbol": "BAN",
+        "name": "Comedian",
+        "price_usd": 0.050847,
+        "change_24h_pct": 14.31,
+        "market_cap_usd": 50840959,
+        "volume_24h_usd": 4914181,
+        "image": "https://coin-images.coingecko.com/coins/images/51100/large/ban.jpg?1730085215"
+      }
+    ],
+    "top_losers": [
+      {
+        "id": "unitas",
+        "symbol": "UP",
+        "name": "Unitas",
+        "price_usd": 0.04792403,
+        "change_24h_pct": -21.15,
+        "market_cap_usd": 13867859,
+        "volume_24h_usd": 832722,
+        "image": "https://coin-images.coingecko.com/coins/images/71531/large/Logo_Mark_200.png?1772722048"
+      },
+      {
+        "id": "claudia-2",
+        "symbol": "CLAUDIA",
+        "name": "Claudia",
+        "price_usd": 0.0110099,
+        "change_24h_pct": -20.97,
+        "market_cap_usd": 10471001,
+        "volume_24h_usd": 2616934,
+        "image": "https://coin-images.coingecko.com/coins/images/102179377/large/claudia.png?1795766808"
+      },
+      {
+        "id": "gala",
+        "symbol": "GALA",
+        "name": "GALA",
+        "price_usd": 0.0009572,
+        "change_24h_pct": -14.24,
+        "market_cap_usd": 50081051,
+        "volume_24h_usd": 612884816,
+        "image": "https://coin-images.coingecko.com/coins/images/12493/large/GALA_token_image_-_200PNG.png?1709725869"
+      },
+      {
+        "id": "bless-2",
+        "symbol": "BLESS",
+        "name": "Bless",
+        "price_usd": 0.00915101,
+        "change_24h_pct": -11.79,
+        "market_cap_usd": 16851126,
+        "volume_24h_usd": 10622763,
+        "image": "https://coin-images.coingecko.com/coins/images/69339/large/Layer_1_%284%29.png?1758523043"
+      },
+      {
+        "id": "peaq-2",
+        "symbol": "PEAQ",
+        "name": "peaq",
+        "price_usd": 0.01657633,
+        "change_24h_pct": -8.43,
+        "market_cap_usd": 44116413,
+        "volume_24h_usd": 1877354,
+        "image": "https://coin-images.coingecko.com/coins/images/51415/large/peaq-token-brand-icon_%281%29.png?1731122664"
+      }
+    ]
+  },
+  "narratives": [
+    {
+      "id": "real-world-assets-rwa",
+      "name": "Real World Assets (RWA)",
+      "market_cap_usd": 70295686497.3265,
+      "change_24h_pct": 2.35,
+      "volume_24h_usd": 2615207274.5690937,
+      "outlier": false,
+      "share_pct": 41.26
+    },
+    {
+      "id": "decentralized-finance-defi",
+      "name": "Decentralized Finance (DeFi)",
+      "market_cap_usd": 52875815143.30298,
+      "change_24h_pct": 4.37,
+      "volume_24h_usd": 3232206621.1850348,
+      "outlier": false,
+      "share_pct": 31.04
+    },
+    {
+      "id": "meme-token",
+      "name": "Meme",
+      "market_cap_usd": 17707081563.725727,
+      "change_24h_pct": 4.21,
+      "volume_24h_usd": 1211403792.4190679,
+      "outlier": false,
+      "share_pct": 10.39
+    },
+    {
+      "id": "artificial-intelligence",
+      "name": "Artificial Intelligence (AI)",
+      "market_cap_usd": 15057672817.886005,
+      "change_24h_pct": 3.69,
+      "volume_24h_usd": 1076469319.6094959,
+      "outlier": false,
+      "share_pct": 8.84
+    },
+    {
+      "id": "depin",
+      "name": "DePIN",
+      "market_cap_usd": 6677729194.287992,
+      "change_24h_pct": 2.76,
+      "volume_24h_usd": 400337052.19244105,
+      "outlier": false,
+      "share_pct": 3.92
+    },
+    {
+      "id": "ai-agents",
+      "name": "AI Agents",
+      "market_cap_usd": 2683286205.819886,
+      "change_24h_pct": 7.12,
+      "volume_24h_usd": 232092277.89014372,
+      "outlier": false,
+      "share_pct": 1.57
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming (GameFi)",
+      "market_cap_usd": 2458204010.930486,
+      "change_24h_pct": 1.61,
+      "volume_24h_usd": 915756483.4095213,
+      "outlier": false,
+      "share_pct": 1.44
+    },
+    {
+      "id": "solana-meme-coins",
+      "name": "Solana Meme",
+      "market_cap_usd": 1706890447.93626,
+      "change_24h_pct": 2.31,
+      "volume_24h_usd": 271571439.6935,
+      "outlier": false,
+      "share_pct": 1.0
+    },
+    {
+      "id": "liquid-staking",
+      "name": "Liquid Staking",
+      "market_cap_usd": 906871726.8482424,
+      "change_24h_pct": 5.38,
+      "volume_24h_usd": 239567762.48112908,
+      "outlier": false,
+      "share_pct": 0.53
+    }
+  ],
+  "rotation": {
+    "strongest": "AI Agents",
+    "strongest_change_24h_pct": 7.12,
+    "weakest": "Gaming (GameFi)",
+    "weakest_change_24h_pct": 1.61
+  },
+  "trending_coins": [
+    {
+      "id": "extended-2",
+      "symbol": "XTEN",
+      "name": "Extended",
+      "market_cap_rank": 349
+    },
+    {
+      "id": "venice-token",
+      "symbol": "VVV",
+      "name": "Venice Token",
+      "market_cap_rank": 54
+    },
+    {
+      "id": "lighter",
+      "symbol": "LIT",
+      "name": "Lighter",
+      "market_cap_rank": 82
+    },
+    {
+      "id": "gala",
+      "symbol": "GALA",
+      "name": "GALA",
+      "market_cap_rank": 379
+    },
+    {
+      "id": "bitcoin",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "market_cap_rank": 1
+    },
+    {
+      "id": "monad",
+      "symbol": "MON",
+      "name": "Monad",
+      "market_cap_rank": 131
+    },
+    {
+      "id": "hyperliquid",
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "market_cap_rank": 10
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "market_cap_rank": 16
+    },
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "market_cap_rank": 7
+    },
+    {
+      "id": "ethereum",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "market_cap_rank": 2
+    }
+  ],
+  "solana_onchain": {
+    "trending_pools": [
+      {
+        "name": "SAKURA / SOL",
+        "reserve_usd": 73114.5623,
+        "volume_24h_usd": 2129915.30366597,
+        "change_24h_pct": 55.7,
+        "address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp"
+      },
+      {
+        "name": "CatFi / SOL",
+        "reserve_usd": 26687.118,
+        "volume_24h_usd": 2129465.54153142,
+        "change_24h_pct": 3483.73,
+        "address": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238"
+      },
+      {
+        "name": "pixel / SOL",
+        "reserve_usd": 31812.8464,
+        "volume_24h_usd": 1503214.79656001,
+        "change_24h_pct": 1250.9,
+        "address": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT"
+      },
+      {
+        "name": "CLAUDIA / SOL",
+        "reserve_usd": 494807.8631,
+        "volume_24h_usd": 1043620.96916438,
+        "change_24h_pct": -22.04,
+        "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+      },
+      {
+        "name": "LAURA / WBTC",
+        "reserve_usd": 119423.9666,
+        "volume_24h_usd": 958429.509366958,
+        "change_24h_pct": 22.8,
+        "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+      },
+      {
+        "name": "AgenC / SOL",
+        "reserve_usd": 217878.4696,
+        "volume_24h_usd": 942174.740687417,
+        "change_24h_pct": 7.46,
+        "address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+      },
+      {
+        "name": "Ollie / SOL",
+        "reserve_usd": 10006.3941,
+        "volume_24h_usd": 722744.995189006,
+        "change_24h_pct": -88.89,
+        "address": "AtSa88jubpmpBWzq31RrdNgMJSbiGxSv7MZXX68y14yu"
+      },
+      {
+        "name": "Punch / SOL",
+        "reserve_usd": 254326.6029,
+        "volume_24h_usd": 713844.719747558,
+        "change_24h_pct": 45.34,
+        "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+      },
+      {
+        "name": "TWO / SOL",
+        "reserve_usd": 138320.597,
+        "volume_24h_usd": 537750.483798978,
+        "change_24h_pct": 12.31,
+        "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+      },
+      {
+        "name": "PINO / SOL",
+        "reserve_usd": 140096.7509,
+        "volume_24h_usd": 357365.016478343,
+        "change_24h_pct": -6.0,
+        "address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD"
+      }
+    ],
+    "new_pools_24h_sample": 20
+  }
+}
